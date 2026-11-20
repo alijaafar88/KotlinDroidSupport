@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!-- Play Store icon: full-bleed square (Play rounds the corners). Same K mark as the adaptive launcher icon. -->
+  <rect width="512" height="512" fill="#6A3FD0"/>
+  <g transform="translate(-74 -68) scale(6)">
+    <path fill="#FFFFFF" d="M36,36h10v15l15,-15h13l-18,18l18,18h-13l-15,-15v15h-10z"/>
+  </g>
+</svg>
